@@ -1,0 +1,1242 @@
+[
+  {
+    "question_id": "y2_Sf_Can_Q1789",
+    "question_text": "Baseboard heaters warm a room using which heat transfer method?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-000.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1789_1.png\r",
+    "match_type": "related",
+    "source": "guide p.28",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1789",
+    "question_text": "Baseboard heaters warm a room using which heat transfer method?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-001.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1789_2.png\r",
+    "match_type": "related",
+    "source": "guide p.26",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1790",
+    "question_text": "A Heat Transfer Unit (HTU) that has both a heating element and a surrounding cabinet is called what?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-002.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1790_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.26",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1793",
+    "question_text": "Why are some air-handling units mounted on springs?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-003.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1793_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.27",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1800",
+    "question_text": "A snow melt system requires what specific component to function?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-004.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1800_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.16",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1803",
+    "question_text": "What is the most effective method of preventing cross-contamination between a potable water supply a...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-005.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1803_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.68",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2050",
+    "question_text": "What is the maximum temperature for a cast iron boiler?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-006.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2050_1.png\r",
+    "match_type": "related",
+    "source": "guide p.56",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2111",
+    "question_text": "How are boilers rated?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-007.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2111_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.33",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2114",
+    "question_text": "What is the net rating of a boiler?...",
+    "section": "Heating Systems",
+    "image_file": "clean-exam-008.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2114_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.33",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1816",
+    "question_text": "Sections of a cast-iron boiler are drawn together and held using what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-009.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1816_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.56",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1817",
+    "question_text": "What allows water to travel between the sections of a cast-iron sectional boiler?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-010.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1817_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.56",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1819",
+    "question_text": "What prevents natural circulation from occurring in a hydronic heating system when circulation is no...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-011.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1819_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.61",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1819",
+    "question_text": "What prevents natural circulation from occurring in a hydronic heating system when circulation is no...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-012.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1819_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.67",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1820",
+    "question_text": "A float-operated device that automatically vents air from a hydronic heating system is called what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-013.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1820_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.60",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1820",
+    "question_text": "A float-operated device that automatically vents air from a hydronic heating system is called what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-014.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1820_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.68",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1822",
+    "question_text": "What is a Lockshield valve used for in a hydronic heating system?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-015.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1822_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.47",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1825",
+    "question_text": "The expansion and contraction of a piping system due to temperature changes is controlled with what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-016.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1825_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.9",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1825",
+    "question_text": "The expansion and contraction of a piping system due to temperature changes is controlled with what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-017.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1825_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.10",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1825",
+    "question_text": "The expansion and contraction of a piping system due to temperature changes is controlled with what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-018.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1825_3.png\r",
+    "match_type": "direct",
+    "source": "guide p.12",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1826",
+    "question_text": "How would one describe a 3-way mixing valve in terms of its inlet and outlet configuration?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-019.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1826_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.86",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1826",
+    "question_text": "How would one describe a 3-way mixing valve in terms of its inlet and outlet configuration?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-020.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1826_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.85",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1827",
+    "question_text": "A unit heater is often used in a hydronic heating system as what?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-021.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1827_1.png\r",
+    "match_type": "related",
+    "source": "guide p.27",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1830",
+    "question_text": "What is one advantage of the reverse return heating system compared to other piping arrangements?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-022.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1830_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.82",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1831",
+    "question_text": "What must be installed on a hydronic heating system because of the different flow velocities present...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-023.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1831_1.png\r",
+    "match_type": "related",
+    "source": "guide p.82",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1832",
+    "question_text": "What is the name of the special tees used in a one-pipe heating system to divert flow into and out o...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-024.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1832_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.43",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1832",
+    "question_text": "What is the name of the special tees used in a one-pipe heating system to divert flow into and out o...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-025.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1832_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.43",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1840",
+    "question_text": "The PRV (Pressure Reducing Valve) in a residential hydronic system is set at what pressure?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-026.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1840_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.61",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1840",
+    "question_text": "The PRV (Pressure Reducing Valve) in a residential hydronic system is set at what pressure?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-027.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1840_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.69",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1843",
+    "question_text": "What is the control system voltage on a heating boiler?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-028.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1843_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.238",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1848",
+    "question_text": "What causes a flow control valve to open?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-029.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1848_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.61",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1848",
+    "question_text": "What causes a flow control valve to open?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-030.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1848_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.67",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1850",
+    "question_text": "What mechanism limits the amount of deflection or sagging in a suspended piping system?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-031.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1850_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.10",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1853",
+    "question_text": "What is one advantage of the Gun Pakt expansion joint?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-032.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1853_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.9",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2053",
+    "question_text": "What type of guide is designed to act as an anchor against side thrust and maintain the axial alignm...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-033.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2053_1.png\r",
+    "match_type": "related",
+    "source": "guide p.10",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2054",
+    "question_text": "What is used to control expansion and contraction in a water boiler?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-034.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2054_1.png\r",
+    "match_type": "related",
+    "source": "guide p.60",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2055",
+    "question_text": "How do you check the water level of a boiler?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-035.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2055_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.63",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2057",
+    "question_text": "What is the main disadvantage of a two-pipe direct return system?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-036.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2057_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.82",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2064",
+    "question_text": "What piping system has approximately the same distance to travel for each heat transfer unit?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-037.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2064_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.82",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2068",
+    "question_text": "What must be installed to protect boilers over 400,000 BTU/hr from low water conditions?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-038.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2068_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.58",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2068",
+    "question_text": "What must be installed to protect boilers over 400,000 BTU/hr from low water conditions?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-039.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2068_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.70",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2070",
+    "question_text": "What controls baseboard radiation?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-040.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2070_1.png\r",
+    "match_type": "related",
+    "source": "guide p.47",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2073",
+    "question_text": "What removes air from the system into the diaphragm tank?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-041.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2073_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.48",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2074",
+    "question_text": "What is the definition of input rating for a boiler?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-042.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2074_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.33",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2075",
+    "question_text": "What type of radiator valve should be installed to prevent unauthorized use?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-043.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2075_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.47",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2076",
+    "question_text": "What is the purpose of a zone valve?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-044.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2076_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.71",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2076",
+    "question_text": "What is the purpose of a zone valve?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-045.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2076_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.47",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2077",
+    "question_text": "Where is the line scoop located?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-046.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2077_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.48",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2078",
+    "question_text": "What mandatory device is required on a coil-type boiler over 400,000 BTU/hr?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-047.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2078_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.62",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2078",
+    "question_text": "What mandatory device is required on a coil-type boiler over 400,000 BTU/hr?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-048.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2078_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.70",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2080",
+    "question_text": "What is the definition of zoning in a hydronic system?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-049.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2080_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.84",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2081",
+    "question_text": "What should be done before removing shipping bars from a bellows-type expansion joint?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-050.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2081_1.png\r",
+    "match_type": "related",
+    "source": "guide p.10",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2082",
+    "question_text": "If a bellows expansion joint does not have control rods, where should the first set of guides be pla...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-051.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2082_1.png\r",
+    "match_type": "related",
+    "source": "guide p.10",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2084",
+    "question_text": "Why should heat tracing not be wrapped on a horizontal line?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-052.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2084_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.90",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2085",
+    "question_text": "When bending a 45-degree angle, where should your mark be on the running end?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-053.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2085_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.92",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2096",
+    "question_text": "When a zone valve opens, what starts the boiler?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-054.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2096_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.71",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2100",
+    "question_text": "Where is heat tracing placed on a pipe?...",
+    "section": "Hydronic Heating",
+    "image_file": "clean-exam-055.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2100_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.90",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1856",
+    "question_text": "When installed properly a wire rope clip develops what percentage of the wire rope's full strength?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-056.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1856_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.115",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1858",
+    "question_text": "Can anyone erect a tube and clamp scaffold on a construction site?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-057.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1858_1.png\r",
+    "match_type": "related",
+    "source": "guide p.122",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1859",
+    "question_text": "What is the maximum length of a scaffold ladder?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-058.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1859_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.121",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1860",
+    "question_text": "What is used on scaffolds to prevent materials tools or debris from falling on workers below?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-059.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1860_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.118",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1860",
+    "question_text": "What is used on scaffolds to prevent materials tools or debris from falling on workers below?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-060.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1860_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.121",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1862",
+    "question_text": "A rope is attached to a post or ring using what type of connection?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-061.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1862_1.png\r",
+    "match_type": "related",
+    "source": "guide p.99",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1866",
+    "question_text": "The centre or core of a wire rope is called what?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-062.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1866_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.100",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1866",
+    "question_text": "The centre or core of a wire rope is called what?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-063.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1866_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.101",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1870",
+    "question_text": "What is the preferred way of attaching a tag line to a load during a lift?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-064.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1870_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.99",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1871",
+    "question_text": "What is the term for the helical twists put into the individual strands of wire rope during manufact...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-065.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1871_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.102",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1872",
+    "question_text": "What is the name of a hand-operated cable winch used with wire rope for pulling and tensioning?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-066.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1872_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.103",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1873",
+    "question_text": "A knot tied in a rope decreases the rope's working strength by what percent?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-067.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1873_1.png\r",
+    "match_type": "related",
+    "source": "guide p.97",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1874",
+    "question_text": "What can be used to change the direction of wire rope during a lift?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-068.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1874_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.103",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1887",
+    "question_text": "How could one improve heat transfer between steam tracing and the process line being traced?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-069.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1887_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.90",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1888",
+    "question_text": "What is the easiest way to trace a small bore vertical pipe?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-070.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1888_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.90",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2002",
+    "question_text": "What is the primary advantage of a single pulley in a rigging system?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-071.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2002_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.128",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2002",
+    "question_text": "What is the primary advantage of a single pulley in a rigging system?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-072.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2002_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.127",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2005",
+    "question_text": "What is the primary purpose of a pre-lift plan?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-073.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2005_1.png\r",
+    "match_type": "related",
+    "source": "guide p.105",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2006",
+    "question_text": "What is a clove hitch primarily used for?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-074.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2006_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.99",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2012",
+    "question_text": "Which knot is used to tie two similar ropes together?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-075.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2012_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.100",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2012",
+    "question_text": "Which knot is used to tie two similar ropes together?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-076.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2012_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.99",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2016",
+    "question_text": "How must wire rope be measured to determine its size?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-077.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2016_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.102",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2021",
+    "question_text": "What is the required height-to-base ratio for a rolling scaffold?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-078.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2021_1.png\r",
+    "match_type": "related",
+    "source": "guide p.119",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2021",
+    "question_text": "What is the required height-to-base ratio for a rolling scaffold?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-079.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2021_2.png\r",
+    "match_type": "related",
+    "source": "guide p.121",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2022",
+    "question_text": "A freestanding scaffold must not exceed what multiple of its smallest base dimension?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-080.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2022_1.png\r",
+    "match_type": "related",
+    "source": "guide p.119",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2023",
+    "question_text": "If a worker remains on a rolling scaffold while it's being moved, what height limitation applies?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-081.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2023_1.png\r",
+    "match_type": "related",
+    "source": "guide p.121",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2139",
+    "question_text": "How should the sheave groove compare to the rope?...",
+    "section": "Rigging Equipment and Hoisting Communication",
+    "image_file": "clean-exam-082.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2139_1.png\r",
+    "match_type": "related",
+    "source": "guide p.116",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1917",
+    "question_text": "Name one advantage of using glass pipe in a piping system....",
+    "section": "Specialty Piping",
+    "image_file": "clean-exam-083.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1917_1.png\r",
+    "match_type": "related",
+    "source": "guide p.148",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2094",
+    "question_text": "What is a good choice of valve for isolation?...",
+    "section": "Specialty Piping",
+    "image_file": "clean-exam-084.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2094_1.png\r",
+    "match_type": "related",
+    "source": "guide p.175",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1921",
+    "question_text": "The majority of all spool drawings are drawn in what view or style?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-085.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1921_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.178",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1922",
+    "question_text": "If you wanted to see what a piping system would look like from the top what type of drawing view wou...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-086.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1922_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.177",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1922",
+    "question_text": "If you wanted to see what a piping system would look like from the top what type of drawing view wou...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-087.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1922_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.176",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1923",
+    "question_text": "A fabricated portion of a piping section that includes all fittings and flanges is referred to as wh...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-088.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1923_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.177",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1923",
+    "question_text": "A fabricated portion of a piping section that includes all fittings and flanges is referred to as wh...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-089.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1923_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.178",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1929",
+    "question_text": "What is the name of a pipe support that is welded directly to the piping and can provide either vert...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-090.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1929_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.12",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1941",
+    "question_text": "What can be used to change the direction of wire rope when doing a lift?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-091.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1941_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.103",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2091",
+    "question_text": "What information is needed for a flange layout?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-092.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2091_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.171",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2091",
+    "question_text": "What information is needed for a flange layout?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-093.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2091_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.172",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2091",
+    "question_text": "What information is needed for a flange layout?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-094.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2091_3.png\r",
+    "match_type": "direct",
+    "source": "guide p.174",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2110",
+    "question_text": "How do you calculate a 45-degree offset?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-095.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2110_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.183",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2110",
+    "question_text": "How do you calculate a 45-degree offset?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-096.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2110_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.184",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2147",
+    "question_text": "What is the plan view in drafting?...",
+    "section": "Drawings Layout and Elevation",
+    "image_file": "clean-exam-097.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2147_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.177",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1950",
+    "question_text": "The service regulator at individual residences further reduces gas pressure to what level?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-098.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1950_1.png\r",
+    "match_type": "related",
+    "source": "guide p.226",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1953",
+    "question_text": "The U-tube manometer works on what principle?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-099.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1953_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.210",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1953",
+    "question_text": "The U-tube manometer works on what principle?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-100.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1953_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.209",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1961",
+    "question_text": "What are the two main categories of burners used in gas appliances?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-101.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1961_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.219",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1961",
+    "question_text": "What are the two main categories of burners used in gas appliances?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-102.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1961_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.219",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1963",
+    "question_text": "Most natural gas burners operate at a manifold pressure of what?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-103.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1963_1.png\r",
+    "match_type": "related",
+    "source": "guide p.216",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1965",
+    "question_text": "What is a piece of equipment that reduces and maintains a set gas pressure called?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-104.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1965_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.226",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1968",
+    "question_text": "Primary air openings on a gas burner can be what type and where are they found?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-105.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1968_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.219",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1968",
+    "question_text": "Primary air openings on a gas burner can be what type and where are they found?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-106.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1968_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.219",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1969",
+    "question_text": "Orifices in a gas burner can be made larger or fine-tuned using what tool?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-107.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1969_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.230",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1970",
+    "question_text": "An Interrupted pilot extinguishes when what event occurs?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-108.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1970_1.png\r",
+    "match_type": "related",
+    "source": "guide p.231",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1971",
+    "question_text": "Aerated pilots are also called what type of pilots?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-109.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1971_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.232",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1972",
+    "question_text": "Post-aerated pilots are also called what?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-110.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1972_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.232",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1973",
+    "question_text": "The gas valve on a furnace is also called what?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-111.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1973_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.234",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1973",
+    "question_text": "The gas valve on a furnace is also called what?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-112.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1973_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.224",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q1983",
+    "question_text": "What is the name of a hand-operated cable winch used with wire rope?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-113.jpg",
+    "csv_label_file": "y2_Sf_Can_Q1983_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.103",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2025",
+    "question_text": "What type of gas meter is typically installed in residential settings?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-114.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2025_1.png\r",
+    "match_type": "related",
+    "source": "guide p.222",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2026",
+    "question_text": "What is the primary function of a service regulator?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-115.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2026_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.226",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2027",
+    "question_text": "What type of gas meter is typically installed in commercial or industrial settings?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-116.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2027_1.png\r",
+    "match_type": "related",
+    "source": "guide p.222",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2031",
+    "question_text": "If a thermopile is used to energize the gas valve, what is used to energize the controller?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-117.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2031_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.238",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2033",
+    "question_text": "What type of pilot is automatically ignited at the call for heat, ignites the main burner, and remai...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-118.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2033_1.png\r",
+    "match_type": "related",
+    "source": "guide p.231",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2034",
+    "question_text": "What are the main types of aerated flames produced by?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-119.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2034_1.png\r",
+    "match_type": "related",
+    "source": "guide p.219",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2035",
+    "question_text": "How are aerated burners classified?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-120.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2035_1.png\r",
+    "match_type": "related",
+    "source": "guide p.219",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2036",
+    "question_text": "What formula is used to find gas consumption?...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-121.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2036_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.230",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2041",
+    "question_text": "A gas meter has a 2 ft proving dial. If it takes 45 seconds for 1 revolution, what is the gas consum...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-122.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2041_1.png\r",
+    "match_type": "direct",
+    "source": "guide p.222",
+    "verified": true
+  },
+  {
+    "question_id": "y2_Sf_Can_Q2041",
+    "question_text": "A gas meter has a 2 ft proving dial. If it takes 45 seconds for 1 revolution, what is the gas consum...",
+    "section": "Gasfitting Fundamentals",
+    "image_file": "clean-exam-123.jpg",
+    "csv_label_file": "y2_Sf_Can_Q2041_2.png\r",
+    "match_type": "direct",
+    "source": "guide p.230",
+    "verified": true
+  }
+]

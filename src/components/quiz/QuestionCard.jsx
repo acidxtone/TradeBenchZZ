@@ -101,6 +101,17 @@ export default function QuestionCard({
             {question.section_name}
           </p>
 
+          {/* Question Image */}
+          {question.image_url && (
+            <div className="mb-6 rounded-lg overflow-hidden border border-slate-200 bg-white">
+              <img
+                src={question.image_url}
+                alt="Question diagram"
+                className="w-full h-auto max-h-80 object-contain"
+              />
+            </div>
+          )}
+
           {/* Question */}
           <h2 className="text-xl font-semibold text-slate-900 leading-relaxed mb-8">
             {question.question_text}
