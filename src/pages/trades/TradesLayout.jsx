@@ -83,3 +83,15 @@ export function GetStartedButton({ className = '' }) {
   );
 }
 
+export function TradesAdTop() {
+  return null;
+}
+
+export function TradesAdMiddle() {
+  return null;
+}
+
+export function TradesAdBottom() {
+  return null;
+}
+
