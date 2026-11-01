@@ -33,7 +33,8 @@ export const questionsApi = {
         option_d: q.options?.d || '',
         correct_answer: q.correct_answer,
         explanation: q.explanation,
-        reference: q.reference || 'AIT Curriculum'
+        reference: q.reference || 'AIT Curriculum',
+        image_url: q.image_url
       }));
     } catch (error) {
       console.error('Error fetching questions:', error);
@@ -69,7 +70,8 @@ export const questionsApi = {
         option_d: q.options?.d || '',
         correct_answer: q.correct_answer,
         explanation: q.explanation,
-        reference: q.reference || 'AIT Curriculum'
+        reference: q.reference || 'AIT Curriculum',
+        image_url: q.image_url
       }));
     } catch (error) {
       console.error('Error fetching questions by section:', error);
